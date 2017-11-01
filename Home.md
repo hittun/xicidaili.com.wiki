@@ -9,87 +9,8 @@
 这就是我们今天要爬虫的网站
 目的是把从nn/1到nn/最大页数的数据给趴下来，保存为excel
 
-源代码分析后，我们可以得到类似html_doc：
-```html
-<html>
-<head>
-<title></title>
-</head>
-<body>
-<table>
-    <tr>
-      <th>国家</th>
-      <th>IP地址</th>
-      <th>端口</th>
-      <th>服务器地址</th>
-      <th>是否匿名</th>
-      <th>类型</th>
-      <th>速度</th>
-      <th>连接时间</th>
-      <th>存活时间</th>
-      
-      <th>验证时间</th>
-    </tr>
-  
-    <tr>
-      <td><img src='http://fs.xicidaili.com/images/flag/cn.png' alt='Cn' /></td>
-      <td>27.40.140.40</td>
-      <td>61234</td>
-      <td>
-        <a>广东湛江</a>
-      </td>
-      <td>高匿</td>
-      <td>HTTP</td>
-      <td class='country'>
-        <div title='0.248秒' class='bar'>
-          <div class='bar_inner fast' style='width:92%'>
-            
-          </div>
-        </div>
-      </td>
-      <td class='country'>
-        <div title='0.049秒' class='bar'>
-          <div class='bar_inner fast' style='width:99%'>
-            
-          </div>
-        </div>
-      </td>
-      
-      <td>1分钟</td>
-      <td>17-10-31 09:01</td>
-    </tr>
-  
-    <tr>
-      <td><img src='http://fs.xicidaili.com/images/flag/cn.png' alt='Cn' /></td>
-      <td>222.184.177.6</td>
-      <td>23735</td>
-      <td>
-        <a>江苏南通</a>
-      </td>
-      <td>高匿</td>
-      <td>HTTPS</td>
-      <td class='country'>
-        <div title='0.248秒' class='bar'>
-          <div class='bar_inner fast' style='width:92%'>
-            
-          </div>
-        </div>
-      </td>
-      <td class='country'>
-        <div title='0.049秒' class='bar'>
-          <div class='bar_inner fast' style='width:99%'>
-            
-          </div>
-        </div>
-      </td>
-      
-      <td>16分钟</td>
-      <td>17-10-31 09:00</td>
-    </tr>
-</table>
-</body>
-</html>
-```
+源代码分析后，我们可以得到类似html_doc
+
 
 ## 第二步 导包
 
